@@ -138,10 +138,14 @@ Good baseline probabilistic model
 
 
 📊 Results
-Model	                 Accuracy  	Precision	  Recall	    F1 Score
-Logistic Regression	   0.8000	    0.8545	    0.6714	    0.7520
-Decision Tree	         0.6839	    0.6842	    0.5571	    0.6142
-Gaussian Naive Bayes   0.7290	    0.7593	    0.5857	    0.6613
+
+Model	                | Accuracy  	|Precision	  |Recall	    |F1 Score
+
+Logistic Regression	  | 0.8000	    |0.8545	      | 0.6714	  | 0.7520
+
+Decision Tree	        | 0.6839	    |0.6842	      | 0.5571	  | 0.6142
+
+Gaussian Naive Bayes  | 0.7290	    |0.7593	      | 0.5857	  | 0.6613
 
 
 Best Performing Model
@@ -157,37 +161,56 @@ This project taught me much more than simply training machine learning models.
 Some key lessons include:
 
 Accuracy alone is not sufficient when evaluating classifiers.
+
 Recall and F1 Score become especially important in applications where missing positive cases has serious consequences.
+
 Feature engineering can significantly improve model performance.
+
 Proper preprocessing is essential before model training.
+
 Decision Trees are intuitive but can easily overfit.
+
 Gaussian Naive Bayes assumes feature independence, which may not hold for real-world datasets like Titanic.
+
 Writing reusable functions makes machine learning code cleaner, easier to maintain, and more scalable.
+
+
 🚀 Future Improvements
 
 Future work on this project includes:
 
 Implementing Random Forest
+
 Exploring Gradient Boosting
+
 Experimenting with XGBoost
+
 Performing Hyperparameter Tuning
+
 Using Cross Validation
+
 Applying Feature Selection techniques
+
 Building an interactive prediction application using Streamlit or Flask
 
 
 🛠️ Technologies Used
 
 Python
+
 Pandas
-NumPy
+
 Matplotlib
+
 Seaborn
+
 Missingno
+
 Scikit-learn
 
 
 👨‍💻 Author
 
 Abdul-Basit Bangahim Saani
+
 Machine Learning Enthusiast | Python Developer | AI Learner
