@@ -19,6 +19,7 @@ I also evaluate models using appropriate performance metrics instead of relying 
 Project Structure
 
 Titanic-ML-Practice/
+
 │
 ├── Titanic.xlsx
 
